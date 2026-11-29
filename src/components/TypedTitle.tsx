@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const FULL = "My Virtual Library";
+const FULL = "Maroua's library";
 
 export function TypedTitle() {
   const [count, setCount] = useState(0);
