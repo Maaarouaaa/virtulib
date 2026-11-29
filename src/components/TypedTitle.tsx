@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const FULL = "M A R O U A ' s library";
+const FULL = "Maroua ' s library";
 
 export function TypedTitle() {
   const [count, setCount] = useState(0);
