@@ -6,7 +6,7 @@ const description =
 
 export const metadata: Metadata = {
   title: {
-    default: "Your virtual library",
+    default: "My Virtual Library",
     template: "%s",
   },
   description,
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     icon: "/favicon.svg",
   },
   openGraph: {
-    title: "Your virtual library",
+    title: "My Virtual Library",
     description,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Your virtual library",
+    title: "My Virtual Library",
     description,
   },
 };
